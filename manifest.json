@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "owner": "AltSquad",
+  "items": [
+    {
+      "id": "radar-pulse",
+      "path": "glyphs/radar-pulse.json",
+      "title": "Радарный скан",
+      "author": "@AltSquad",
+      "v": 1,
+      "category": "Эффекты",
+      "tags": [
+        "Эффекты",
+        "Минимал"
+      ]
+    },
+    {
+      "id": "orbit-clock",
+      "path": "glyphs/orbit-clock.json",
+      "title": "Орбитальные часы",
+      "author": "@AltSquad",
+      "v": 1,
+      "category": "Часы",
+      "tags": [
+        "Часы",
+        "Минимал"
+      ]
+    },
+    {
+      "id": "pixel-heart",
+      "path": "glyphs/pixel-heart.json",
+      "title": "Пульс сердца",
+      "author": "@AltSquad",
+      "v": 1,
+      "category": "Иконки",
+      "tags": [
+        "Иконки",
+        "Анимация"
+      ]
+    },
+    {
+      "id": "rain-drops",
+      "path": "glyphs/rain-drops.json",
+      "title": "Ночной дождь",
+      "author": "@AltSquad",
+      "v": 1,
+      "category": "Природа",
+      "tags": [
+        "Природа",
+        "Анимация"
+      ]
+    },
+    {
+      "id": "vinyl-spin",
+      "path": "glyphs/vinyl-spin.json",
+      "title": "Виниловый диск",
+      "author": "@AltSquad",
+      "v": 1,
+      "category": "Эффекты",
+      "tags": [
+        "Эффекты",
+        "Музыка"
+      ]
+    },
+    {
+      "id": "star-burst",
+      "path": "glyphs/star-burst.json",
+      "title": "Вспышка сверхновой",
+      "author": "@AltSquad",
+      "v": 1,
+      "category": "Эффекты",
+      "tags": [
+        "Эффекты",
+        "Минимал"
+      ]
+    },
+    {
+      "id": "mini-radar-4a",
+      "path": "glyphs/mini-radar-4a.json",
+      "title": "Компактный радар",
+      "author": "@AltSquad",
+      "v": 4,
+      "category": "Эффекты",
+      "tags": [
+        "Эффекты",
+        "13x13"
+      ]
+    },
+    {
+      "id": "mini-heart-4a",
+      "path": "glyphs/mini-heart-4a.json",
+      "title": "Сердце 13x13",
+      "author": "@AltSquad",
+      "v": 4,
+      "category": "Иконки",
+      "tags": [
+        "Иконки",
+        "13x13"
+      ]
+    },
+    {
+      "id": "mini-wave-4a",
+      "path": "glyphs/mini-wave-4a.json",
+      "title": "Волна 13x13",
+      "author": "@AltSquad",
+      "v": 4,
+      "category": "Природа",
+      "tags": [
+        "Природа",
+        "13x13"
+      ]
+    },
+    {
+      "id": "mini-clock-4a",
+      "path": "glyphs/mini-clock-4a.json",
+      "title": "Стрелка 13x13",
+      "author": "@AltSquad",
+      "v": 4,
+      "category": "Часы",
+      "tags": [
+        "Часы",
+        "13x13"
+      ]
+    },
+    {
+      "id": "mini-vinyl-4a",
+      "path": "glyphs/mini-vinyl-4a.json",
+      "title": "Винил 13x13",
+      "author": "@AltSquad",
+      "v": 4,
+      "category": "Эффекты",
+      "tags": [
+        "Эффекты",
+        "Музыка",
+        "13x13"
+      ]
+    },
+    {
+      "id": "mini-rain-4a",
+      "path": "glyphs/mini-rain-4a.json",
+      "title": "Дождь 13x13",
+      "author": "@AltSquad",
+      "v": 4,
+      "category": "Природа",
+      "tags": [
+        "Природа",
+        "13x13"
+      ]
+    }
+  ]
+}
